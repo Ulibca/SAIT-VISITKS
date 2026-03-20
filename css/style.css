@@ -48,10 +48,35 @@ main {
     padding-bottom: 100px;
 }
 
+/* Дополнительные стили для красоты (опционально) */
 footer {
-    margin: -100px auto 0;
-    position: relative;
-    height: 100px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Стили для блоков с текстом */
+.footer__block {
+    display: inline-block;
+    width: 335px;
+    text-transform: uppercase; /* Делаем все буквы прописными */
+    vertical-align: top; /* Выравнивание по верхнему краю */
+}
+
+/* Стили для блока с иконками */
+.footer__icons {
+    display: inline-block;
+    width: 335px;
+    text-align: right; /* Выравнивание текста по правому краю */
+    vertical-align: top; /* Выравнивание по верхнему краю */
+}
+
+/* Стили для иконок */
+.footer__img {
+    width: 50px;
+    margin-left: 10px; /* Внешний отступ слева */
 }
 
 /* Задание 3 - Оформление страницы */
